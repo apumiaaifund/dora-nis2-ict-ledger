@@ -1,0 +1,8 @@
+[package]
+name = "dora-nis2-ict-ledger"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-Float Rust 2021 EU DORA (Reg. 2022/2554) & NIS2 ICT Third-Party Concentration & Incident SLA Engine"
+license = "MIT"
+
+[dependencies]
